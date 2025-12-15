@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Հարսանյաց հրավիրատոմս</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Music -->
+<audio id="bgMusic" loop>
+  <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Overlay -->
+<div class="overlay" id="overlay">
+  <p>Սեղմեք բացելու համար 🤍</p>
+</div>
+
+<div class="container hidden" id="container">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="anun">
+        <h1 class="names animate-slide-up">
+      Արման <span>և</span> Սաթեն
+    </h1>
+    </div>
+  </section>
+
+  <!-- TEXT + DATE -->
+  <section class="section animate-fade-up" style="background-color: #00000030;">
+    <div class="row" style="display: flex; justify-content: space-between;">
+      <div class="col" style="width: 50%;">
+        <div class="img">
+          <picture>
+            <img src="IMG-20250519-WA0041.jpg" alt="" style="width: 230px;"> 
+          </picture>
+        </div>
+      </div>
+      <div class="col">
+       <p class="text" style="background-color: #00000066; color: white; padding: 10px; border-radius: 20px; margin-top: 45px; margin-left: 10px;">
+      Սիրով հրավիրում ենք Ձեզ  
+      մեր կյանքի ամենակարևոր օրվան
+    </p>
+    <p style="font-size: 30px;font-family: fantasy; margin-left: 50px;">23</p>
+    <p style="font-size: 30px; font-family: fantasy; margin-left: 50px;">12</p>
+    <p style="font-size: 30px; font-family: fantasy; margin-left: 50px;">2025</p>
+      </div>
+    </div>
+
+   
+  </section>
+   <section class="section animate-fade-up">
+    <div class="row">
+      <div class="col">
+        <p style="padding-bottom: 30px; font-size: 18px;">
+          Այդ օրն ականատես կլինենք մի սիրո պատմության,
+             որը հաղթել է հեռավորությանը, ժամանակին:
+        </p>
+      </div>
+    </div>
+    <div class="row" style="display: flex; justify-content: center;">
+      <div class="col">
+        <div class="img">
+          <picture>
+            <img src="IMG-20251210-WA0015.jpg" alt="" style="width: 230px; border-radius: 40px;"> 
+          </picture>
+        </div>
+      </div>
+    </div>
+
+   
+  </section>
+  <section>
+
+  </section>
+  <!-- COUNTDOWN -->
+  <section class="section animate-fade-up delay-1" style="background-color: #00000030;">
+    <div class="countdown" style="padding-top: 50px; padding-bottom: 50px;">
+      <h2>Մինչ մեր օրը</h2>
+      <div class="time-boxes">
+        <div class="box">
+          <span id="days">0</span>
+          <small>օր</small>
+        </div>
+        <div class="box">
+          <span id="hours">0</span>
+          <small>ժամ</small>
+        </div>
+        <div class="box">
+          <span id="minutes">0</span>
+          <small>րոպե</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section class="section animate-fade-up delay-2">
+    <div class="timeline">
+      <h2 style="padding: 25px; padding-bottom: 35px;">Ժամանակացույց</h2>
+
+      
+      </div>
+
+      <div class="event">
+        <img src="home-unselected-state-svgrepo-com.svg" alt="Հարսի տուն">
+        <div class="event-info">
+          <span>13:00</span>
+          <p>Հարսի տուն</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <img src="church-svgrepo-com.svg" alt="Եկեղեցի">
+        <div class="event-info">
+          <span>15:00</span>
+          <p>Եկեղեցի-Խոր Վիրապ</p>
+        </div>
+      </div>
+
+      <div class="event">
+        <img src="ring-bell-svgrepo-com (2).svg" alt="Ռեստորան">
+        <div class="event-info">
+          <span>15։30</span>
+          <p>Ռեստորան-Vahagni Hall</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+<!-- ...առաջին բոլոր section-ները մնացել են անփոփոխ ... -->
+
+<!-- RSVP / Participation notice -->
+<section class="section rsvp-section animate-fade-up delay-3">
+  <div class="rsvp-bg"></div>
+  <p class="rsvp-text" style="padding: 30px;">
+    Սիրով կսպասենք Ձեզ` մեզ հետ տոնելու մեր կյանքի լավագույն օրը🤍
+  </p>
+</section>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
